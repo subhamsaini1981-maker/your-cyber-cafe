@@ -1,68 +1,103 @@
-<!doctype html>
+
+<!DOCTYPE html>
 <html lang="hi">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="YOUR CYBER CAFE - Digital service assistance, online forms and application guidance.">
-<title>YOUR CYBER CAFE | Digital Service Partner</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>YOUR CYBER CAFE | Digital Services</title>
 <style>
-:root{--navy:#123d70;--blue:#1769aa;--pale:#edf6ff;--ink:#17324d;--muted:#60758b;--white:#fff}
-*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Arial,Helvetica,sans-serif;color:var(--ink);background:#f7fbff;line-height:1.6}
-a{color:inherit;text-decoration:none}.wrap{width:min(1100px,92%);margin:auto}
-header{background:#fff;position:sticky;top:0;z-index:5;box-shadow:0 2px 14px #123d7012}
-.nav{display:flex;align-items:center;justify-content:space-between;gap:18px;padding:14px 0}.brand{font-weight:800;color:var(--navy);font-size:1.12rem}.brand span{display:block;font-size:.72rem;letter-spacing:1.5px;color:var(--blue)}
-nav{display:flex;gap:20px;flex-wrap:wrap;font-size:.92rem;color:#35536f}
-.btn{display:inline-block;background:var(--blue);color:white;padding:11px 18px;border-radius:9px;font-weight:700;border:0}
-.hero{background:linear-gradient(120deg,#123d70,#1769aa);color:white;padding:76px 0}
-.hero-grid{display:grid;grid-template-columns:1.3fr .7fr;gap:35px;align-items:center}
-.eyebrow{font-weight:700;letter-spacing:1px;color:#cce6ff}.hero h1{font-size:clamp(2.2rem,5vw,3.6rem);line-height:1.08;margin:12px 0}.hero p{max-width:620px;color:#e4f2ff;font-size:1.08rem}
-.hero-card{background:#fff;color:var(--navy);border-radius:18px;padding:25px;box-shadow:0 18px 40px #092b5040}.hero-card strong{font-size:1.2rem}.hero-card p{color:var(--muted);font-size:.95rem}
-section{padding:58px 0}.section-title{text-align:center;margin:0 auto 30px;max-width:680px}.section-title h2{color:var(--navy);font-size:2rem;margin:0 0 8px}.section-title p{color:var(--muted);margin:0}
-.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.card{background:#fff;border:1px solid #dceaf7;border-radius:14px;padding:22px;box-shadow:0 7px 22px #123d7009}.icon{font-size:1.8rem}.card h3{margin:8px 0;color:var(--navy)}.card p{margin:0;color:var(--muted);font-size:.95rem}
-.steps{background:var(--pale)}.step-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.step{background:white;border-radius:12px;padding:20px}.step b{color:var(--blue);font-size:1.15rem}
-.contact{background:#123d70;color:#fff;text-align:center}.contact h2{font-size:2rem;margin-top:0}.contact p{color:#dcecff}.contact .btn{background:#fff;color:var(--navy);margin:8px}
-.note{font-size:.86rem;color:var(--muted);background:#fff;border-left:4px solid #77b8ee;padding:14px 16px;border-radius:8px}
-footer{background:#0b2b4e;color:#d7e8f8;padding:24px 0;text-align:center;font-size:.9rem}
-@media(max-width:760px){.hero-grid{grid-template-columns:1fr}.cards,.step-grid{grid-template-columns:1fr 1fr}nav{display:none}.hero{padding:55px 0}}
-@media(max-width:480px){.cards,.step-grid{grid-template-columns:1fr}.nav .btn{padding:9px 12px;font-size:.85rem}}
+*{box-sizing:border-box}
+body{margin:0;font-family:Arial,sans-serif;background:#f4f7ff;color:#17233d}
+header{background:#101f45;color:white;padding:18px 5%;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px}
+header h2{margin:0;color:#70d5ff}
+nav a{color:white;text-decoration:none;margin:8px;font-size:14px}
+.hero{background:linear-gradient(130deg,#102451,#1769aa);color:white;padding:65px 6%;text-align:center}
+.hero h1{font-size:36px;margin:10px}
+.hero p{font-size:17px;line-height:1.7}
+.btn{display:inline-block;background:#12b981;color:white;padding:13px 20px;border-radius:9px;text-decoration:none;font-weight:bold;margin:8px}
+.btn2{background:white;color:#123}
+section{padding:38px 6%;max-width:1100px;margin:auto}
+h2{text-align:center;color:#153568}
+.search{display:block;width:100%;padding:14px;border:1px solid #ccd5e5;border-radius:9px;font-size:16px;margin:20px 0}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px}
+.card{background:white;padding:22px;border-radius:14px;box-shadow:0 5px 18px #17233d12}
+.card h3{color:#1769aa;margin-top:0}
+.card p{line-height:1.6;color:#526078}
+.steps{background:#e8f2ff;padding:22px;border-radius:12px;line-height:2}
+.contact{text-align:center;background:#102451;color:white;padding:35px 15px;border-radius:14px}
+footer{text-align:center;background:#091631;color:white;padding:20px;font-size:13px}
 </style>
 </head>
 <body>
-<header><div class="wrap nav">
-  <a class="brand" href="#">YOUR CYBER CAFE<span>DIGITAL SERVICE PARTNER</span></a>
-  <nav><a href="#services">Services</a><a href="#how">How It Works</a><a href="#about">About</a><a href="#contact">Contact</a></nav>
-  <a class="btn" href="https://wa.me/918199823028?text=Namaste%2C%20mujhe%20service%20ki%20jankari%20chahiye.">WhatsApp</a>
-</div></header>
-<main>
-<section class="hero"><div class="wrap hero-grid">
- <div><div class="eyebrow">WELCOME / आपका स्वागत है</div><h1>Your Digital Work, Made Simpler.</h1>
- <p>Online form assistance, document-service guidance and application support — friendly help, clear information.</p>
- <a class="btn" href="#services">Explore Services / सेवाएँ देखें</a></div>
- <div class="hero-card"><strong>YOUR CYBER CAFE</strong><p>आपके डिजिटल काम में मदद के लिए एक आसान संपर्क केंद्र।</p><hr style="border:0;border-top:1px solid #e1edf7"><b>Need help?</b><p>अपनी ज़रूरत WhatsApp पर बताइए। हम उपलब्धता और प्रक्रिया की जानकारी देंगे।</p>
- <a class="btn" href="https://wa.me/918199823028">Chat on WhatsApp</a></div>
-</div></section>
-<section id="services"><div class="wrap">
- <div class="section-title"><h2>Our Services / हमारी सेवाएँ</h2><p>नीचे दी गई सेवाओं के बारे में जानकारी और आवेदन-सहायता के लिए संपर्क करें।</p></div>
- <div class="cards">
-  <article class="card"><div class="icon">🪪</div><h3>PAN Card Assistance</h3><p>नए PAN और सुधार की प्रक्रिया के बारे में मार्गदर्शन।</p></article>
-  <article class="card"><div class="icon">🧾</div><h3>Aadhaar Guidance</h3><p>उपलब्ध Aadhaar सेवाओं और आधिकारिक केंद्रों की जानकारी।</p></article>
-  <article class="card"><div class="icon">📄</div><h3>Certificates</h3><p>Income, Caste और Domicile certificate आवेदन-सहायता।</p></article>
-  <article class="card"><div class="icon">💻</div><h3>Online Forms</h3><p>सरकारी और शैक्षणिक फॉर्म भरने में सहायता।</p></article>
-  <article class="card"><div class="icon">🔎</div><h3>Application Status</h3><p>आवेदन की स्थिति जाँचने की प्रक्रिया में मार्गदर्शन।</p></article>
-  <article class="card"><div class="icon">🖨️</div><h3>Print & Digital Help</h3><p>प्रिंट, स्कैन और अन्य डिजिटल कार्यों की जानकारी।</p></article>
- </div>
-</div></section>
-<section class="steps" id="how"><div class="wrap">
- <div class="section-title"><h2>How It Works / कैसे काम करता है</h2><p>तीन आसान चरणों में हमसे संपर्क करें।</p></div>
- <div class="step-grid"><div class="step"><b>01 — Choose</b><h3>सेवा चुनें</h3><p>जिस काम में मदद चाहिए, उसे चुनें।</p></div><div class="step"><b>02 — Contact</b><h3>WhatsApp करें</h3><p>अपनी सामान्य पूछताछ भेजें।</p></div><div class="step"><b>03 — Confirm</b><h3>जानकारी लें</h3><p>आवश्यक दस्तावेज़, शुल्क और प्रक्रिया पहले स्पष्ट करें।</p></div></div>
-</div></section>
-<section id="about"><div class="wrap"><div class="section-title"><h2>About Us / हमारे बारे में</h2><p>YOUR CYBER CAFE का उद्देश्य डिजिटल सेवाओं की जानकारी और ऑनलाइन प्रक्रियाओं में सरल सहायता देना है।</p></div>
- <p class="note"><b>Important:</b> YOUR CYBER CAFE is an independent assistance service and is not a government website. सरकारी सेवाओं की स्वीकृति संबंधित विभाग के नियमों पर निर्भर करती है। कृपया OTP, password, UPI PIN या पूरा Aadhaar नंबर WhatsApp पर साझा न करें।</p>
-</div></section>
-<section class="contact" id="contact"><div class="wrap"><h2>Let’s Get Your Work Done</h2><p>सेवा की जानकारी के लिए WhatsApp पर संपर्क करें।</p>
- <a class="btn" href="https://wa.me/918199823028?text=Namaste%2C%20YOUR%20CYBER%20CAFE%20se%20mujhe%20jankari%20chahiye.">WhatsApp: 8199823028</a>
- <p style="font-size:.9rem">Address: Near LIC Office, M/Garh Road, opposite Court Road, Narnaul, Haryana.</p>
-</div></section>
-</main>
-<footer><div class="wrap">© 2026 YOUR CYBER CAFE. All rights reserved.</div></footer>
-</body></html>
+
+<header>
+<h2>YOUR CYBER CAFE</h2>
+<nav>
+<a href="#home">Home</a>
+<a href="#services">Services</a>
+<a href="#about">About</a>
+<a href="#contact">Contact</a>
+</nav>
+</header>
+
+<div class="hero" id="home">
+<p>WELCOME TO YOUR CYBER CAFE</p>
+<h1>Your Digital Work, Made Simpler!</h1>
+<p>Online Form Assistance • Document Services • Digital Support</p>
+<a class="btn" href="#services">Explore Services</a>
+<a class="btn btn2" href="https://wa.me/918199823028">WhatsApp Us</a>
+</div>
+
+<section id="services">
+<h2>Our Services | हमारी सेवाएँ</h2>
+<input class="search" id="search" placeholder="Search services...">
+<div class="cards" id="cards">
+
+<div class="card"><h3>PAN Card</h3><p>PAN Card application और संबंधित सहायता।</p></div>
+<div class="card"><h3>Aadhaar Guidance</h3><p>Aadhaar से जुड़ी सेवाओं की जानकारी और मार्गदर्शन।</p></div>
+<div class="card"><h3>Income Certificate</h3><p>Income Certificate आवेदन में सहायता।</p></div>
+<div class="card"><h3>Caste Certificate</h3><p>Caste Certificate आवेदन में सहायता।</p></div>
+<div class="card"><h3>Domicile Certificate</h3><p>Residence Certificate आवेदन में सहायता।</p></div>
+<div class="card"><h3>Online Forms</h3><p>सरकारी और अन्य ऑनलाइन फॉर्म भरने में सहायता।</p></div>
+<div class="card"><h3>Application Status</h3><p>आवेदन की स्थिति जाँचने में मार्गदर्शन।</p></div>
+<div class="card"><h3>Print & Digital Help</h3><p>प्रिंट, स्कैन और अन्य डिजिटल सेवाएँ।</p></div>
+
+</div>
+</section>
+
+<section id="about">
+<h2>How It Works | काम कैसे होता है?</h2>
+<div class="steps">
+<b>01.</b> अपनी जरूरत की सेवा चुनें।<br>
+<b>02.</b> WhatsApp पर हमसे संपर्क करें।<br>
+<b>03.</b> जरूरी जानकारी और प्रक्रिया समझें।<br>
+<b>04.</b> संबंधित आधिकारिक पोर्टल पर आवेदन करें।
+</div>
+</section>
+
+<section>
+<div class="contact" id="contact">
+<h2 style="color:white">Let's Get Your Work Done!</h2>
+<p>अपनी सेवा के बारे में जानकारी के लिए WhatsApp करें।</p>
+<a class="btn" href="https://wa.me/918199823028?text=Namaste%20YOUR%20CYBER%20CAFE">Chat on WhatsApp</a>
+<p>Phone: 8199823028</p>
+</div>
+</section>
+
+<footer>
+© 2026 YOUR CYBER CAFE. All Rights Reserved.
+<br><br>
+यह एक स्वतंत्र डिजिटल सहायता सेवा है, सरकारी वेबसाइट नहीं।
+</footer>
+
+<script>
+document.getElementById("search").addEventListener("input",function(){
+let q=this.value.toLowerCase();
+document.querySelectorAll(".card").forEach(function(card){
+card.style.display=card.innerText.toLowerCase().includes(q)?"block":"none";
+});
+});
+</script>
+
+</body>
+</html>
